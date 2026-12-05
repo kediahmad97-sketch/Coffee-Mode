@@ -1,0 +1,227 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8F1E7;
+    color: #4B2E24;
+    text-align: center;
+}
+
+header {
+    background-color: #6F4E37;
+    color: white;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h1 span,
+h2 span {
+    display: block;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+main {
+    padding: 30px;
+}
+
+h2 {
+    color: #6F4E37;
+}
+
+.coffee-card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 12px;
+    max-width: 350px;
+}
+
+footer {
+    background-color: #6F4E37;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+body {
+    
+    background-color: #F8F1E7;
+    
+    font-family: Arial, sans-serif;
+    
+    color: #4B2E24;
+    
+    text-align: center;
+    
+    margin: 0;
+    
+}
+
+header {
+    
+    background-color: #6F4E37;
+    
+    color: white;
+    
+    padding: 25px;
+    
+}
+
+main {
+    
+    padding: 40px 15px;
+    
+}
+
+.coffee-card {
+    
+    background-color: white;
+    
+    width: 350px;
+    
+    max-width: 85%;
+    
+    margin: 20px auto;
+    
+    padding: 25px;
+    
+    border-radius: 15px;
+    
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    
+}
+
+h2 {
+    
+    color: #6F4E37;
+    
+    margin-bottom: 25px;
+    
+}
+
+label {
+    
+    display: block;
+    
+    text-align: right;
+    
+    margin-bottom: 8px;
+    
+    font-weight: bold;
+    
+}
+
+input {
+    
+    width: 90%;
+    
+    padding: 12px;
+    
+    border: 1px solid #B89B7B;
+    
+    border-radius: 8px;
+    
+    font-size: 15px;
+    
+}
+
+input:focus {
+    
+    outline: 2px solid #6F4E37;
+    
+}
+
+button {
+    
+    background-color: #6F4E37;
+    
+    color: white;
+    
+    padding: 12px 30px;
+    
+    border: none;
+    
+    border-radius: 8px;
+    
+    cursor: pointer;
+    
+    font-size: 16px;
+    
+}
+
+button:hover {
+    
+    background-color: #4B2E24;
+    
+}
+
+a {
+    
+    color: #8B5E3C;
+    
+    text-decoration: none;
+    
+    font-weight: bold;
+    
+}
+
+a:hover {
+    
+    text-decoration: underline;
+    
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li{
+    display: inline;
+}
+
+nav a{
+    color:#FFFFFF;
+    text-decoration: none;
+    padding:14px 20px;
+    display: inline-flex;
+}
+select {
+    width: 160px;
+    height: 38px;
+    padding: 5px 12px;
+    background-color: #ffffff;
+    border: 2px solid #d2b18e;
+    border-radius: 20px;
+    color: #4b3024;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    cursor: pointer;
+    direction: rtl;
+    appearance: none;
+    -webkit-appearance: none;
+    
+    /* سهم القائمة */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234b3024' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: left 12px center;
+}
+
+select:focus {
+    border-color: #d2b18e;
+    box-shadow: 0 0 0 3px rgba(128, 196, 245, 0.25);
+}
